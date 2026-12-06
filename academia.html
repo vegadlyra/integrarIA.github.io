@@ -13,6 +13,7 @@
     --cinza:#f5f5f5;
     --texto:#1a1a1a;
     --borda:#ddd;
+    --amarelo:#ff9800;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.5}
@@ -33,12 +34,15 @@
   .card h3{font-size:15px;margin-bottom:8px;color:var(--verde-escuro)}
   .card p{font-size:14px;margin:0}
   .destaque{background:#eef7f1;border:1px solid var(--verde);border-radius:10px;padding:16px;margin-top:16px}
+  .destaque.amarelo{background:#fff3e0;border:1px solid var(--amarelo);}
   .destaque h3{color:var(--verde-escuro);margin-bottom:8px;font-size:16px}
+  .destaque.amarelo h3{color:#e65100;}
   .destaque p{margin:0;font-size:14px}
   .cta{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;margin-top:12px}
   .cta:hover{background:var(--verde-escuro)}
   .whatsapp{display:inline-flex;align-items:center;gap:8px;color:var(--verde);text-decoration:none;font-weight:600;font-size:14px;margin-top:10px}
   .whatsapp:hover{text-decoration:underline}
+  code{background:#eee;padding:2px 6px;border-radius:4px;font-family:Consolas,monospace;font-size:13px}
   footer{padding:24px;color:#666;font-size:13px;text-align:center;border-top:1px solid var(--borda)}
   .emoji{font-size:18px}
 </style>
@@ -73,7 +77,7 @@
     <div class="grid">
       <div class="card">
         <h3><span class="emoji">🔒</span> Modo SEGURO</h3>
-        <p>Começa só a ler. Só cria, edita ou apaga ficheiros se tu ligares as ações. Nenhuma ação acontece sem a tua aprovação explícita.</p>
+        <p>Começa só a ler. Só cria ou edita ficheiros se ligares a caixa <code>Permitir propor alterações e comandos</code>. Cada ação pede a tua aprovação explícita antes de tocar em ficheiros.</p>
       </div>
       <div class="card">
         <h3><span class="emoji">⚡</span> Modo TRUST</h3>
@@ -91,11 +95,26 @@
   </section>
 
   <section>
+    <h2>Precisas de ajuda para instalar?</h2>
+    <p>O <b>launcher da Academia</b> (<code>1-Lançar-Academia.bat</code>) verifica o teu computador antes de começar:</p>
+    <ul>
+      <li>Confere se tens Python e Ollama instalados</li>
+      <li>Verifica se o modelo <code>qwen3.5:4b</code> está baixado (e baixa se faltar)</li>
+      <li>Garante que a porta 5000 está livre</li>
+      <li>Lança a Academia e abre o browser automaticamente</li>
+    </ul>
+    <div class="destaque amarelo">
+      <h3>⚠️ Nota sobre o launcher</h3>
+      <p>O launcher é um ficheiro <code>.bat</code> que entregas junto com a Academia. Executa-o no computador de destino para configurar tudo de uma vez.</p>
+    </div>
+  </section>
+
+  <section>
     <h2>Como começar</h2>
     <ol>
       <li>Instala o <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> no teu computador.</li>
       <li>Baixa um modelo leve, por exemplo: <code>ollama run qwen3.5:4b</code>.</li>
-      <li>Executa a ponte local da Academia e abre <code>http://127.0.0.1:5000/academia</code>.</li>
+      <li>Executa a ponte local da Academia (ou o launcher) e abre <code>http://127.0.0.1:5000/academia</code>.</li>
       <li>Escolhe a pasta de trabalho, o modo (SEGURO ou TRUST) e começa a usar.</li>
     </ol>
   </section>
