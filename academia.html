@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academia Vegadlyra — Agente local, offline e sem custos</title>
+<meta name="description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Modo SEGURO/TRUST, barra de RAM, aprovação de cada ação.">
+<meta name="color-scheme" content="light">
+<style>
+  :root{
+    --verde:#1b9e4b;
+    --verde-escuro:#147a36;
+    --cinza:#f5f5f5;
+    --texto:#1a1a1a;
+    --borda:#ddd;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.5}
+  .container{max-width:720px;margin:0 auto;padding:24px}
+  header{background:var(--verde);color:#fff;padding:32px 24px;border-radius:12px 12px 0 0}
+  header h1{font-size:26px;margin-bottom:8px}
+  header p{font-size:16px;opacity:0.95}
+  .badge{display:inline-block;background:rgba(255,255,255,0.2);color:#fff;padding:4px 10px;border-radius:999px;font-size:12px;margin-top:12px}
+  section{padding:28px 24px;border-bottom:1px solid var(--borda)}
+  section:last-child{border-bottom:none}
+  h2{font-size:20px;margin-bottom:14px;color:var(--verde-escuro)}
+  p{margin-bottom:12px}
+  ul{margin:0 0 14px 20px}
+  li{margin-bottom:6px}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--cinza);border:1px solid var(--borda);border-radius:10px;padding:16px}
+  .card h3{font-size:15px;margin-bottom:8px;color:var(--verde-escuro)}
+  .card p{font-size:14px;margin:0}
+  .destaque{background:#eef7f1;border:1px solid var(--verde);border-radius:10px;padding:16px;margin-top:16px}
+  .destaque h3{color:var(--verde-escuro);margin-bottom:8px;font-size:16px}
+  .destaque p{margin:0;font-size:14px}
+  .cta{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;margin-top:12px}
+  .cta:hover{background:var(--verde-escuro)}
+  .whatsapp{display:inline-flex;align-items:center;gap:8px;color:var(--verde);text-decoration:none;font-weight:600;font-size:14px;margin-top:10px}
+  .whatsapp:hover{text-decoration:underline}
+  footer{padding:24px;color:#666;font-size:13px;text-align:center;border-top:1px solid var(--borda)}
+  .emoji{font-size:18px}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🎓 Academia Vegadlyra</h1>
+    <p>Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica.</p>
+    <span class="badge">Local · Offline · Zero custo</span>
+  </header>
+
+  <section>
+    <h2>O que é</h2>
+    <p>A Academia é um assistente que executa no <b>teu próprio computador</b>, usando modelos de IA instalados localmente (via Ollama). Nada sai da tua máquina, nada é enviado para a nuvem e não pagas nada por mês nem por uso.</p>
+  </section>
+
+  <section>
+    <h2>Por que existe</h2>
+    <p>As ferramentas de IA mais comuns exigem:</p>
+    <ul>
+      <li>Ligação permanente à internet</li>
+      <li>Subscrições mensais ou pagamento por uso</li>
+      <li>Hardware recente com placa gráfica potente</li>
+      <li>Envio dos teus dados para servidores de terceiros</li>
+    </ul>
+    <p>Se tens pouco orçamento, hardware antigo ou precisas de privacidade total, essas soluções não servem. A Academia foi feita para funcionar com o que já tens.</p>
+  </section>
+
+  <section>
+    <h2>O que faz de diferente</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><span class="emoji">🔒</span> Modo SEGURO</h3>
+        <p>Começa só a ler. Só cria, edita ou apaga ficheiros se tu ligares as ações. Nenhuma ação acontece sem a tua aprovação explícita.</p>
+      </div>
+      <div class="card">
+        <h3><span class="emoji">⚡</span> Modo TRUST</h3>
+        <p>Já entra com as ações ligadas, para não te esqueceres de as ativar. Mesmo assim, cada alteração continua a pedir a tua confirmação antes de tocar em ficheiros.</p>
+      </div>
+      <div class="card">
+        <h3><span class="emoji">🧠</span> Barra de RAM</h3>
+        <p>Mostra em tempo real quanta memória está livre no teu computador e permite libertar o modelo da memória com um clique. Nada é apagado do disco.</p>
+      </div>
+      <div class="card">
+        <h3><span class="emoji">💬</span> Output direto</h3>
+        <p>O modelo executa primeiro e resume o que fez em poucas linhas. Sem introduções longas, sem recheio que queime a janela de contexto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como começar</h2>
+    <ol>
+      <li>Instala o <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> no teu computador.</li>
+      <li>Baixa um modelo leve, por exemplo: <code>ollama run qwen3.5:4b</code>.</li>
+      <li>Executa a ponte local da Academia e abre <code>http://127.0.0.1:5000/academia</code>.</li>
+      <li>Escolhe a pasta de trabalho, o modo (SEGURO ou TRUST) e começa a usar.</li>
+    </ol>
+  </section>
+
+  <div class="destaque">
+    <h3>Queres experimentar?</h3>
+    <p>A Academia está disponível para uso local. Contacta pelo WhatsApp para saber como instalar na tua máquina.</p>
+    <a href="https://wa.me/351930448512" class="whatsapp" target="_blank" rel="noopener">💬 Falar pelo WhatsApp</a>
+  </div>
+
+  <footer>
+    Academia Vegadlyra · Ferramenta local, privada e sem custos de subscrição · <a href="https://vegadlyra.github.io/" style="color:var(--verde);text-decoration:none">Página inicial</a>
+  </footer>
+</div>
+</body>
+</html>
