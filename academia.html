@@ -122,6 +122,10 @@
   <section>
     <h2>Escolhe o teu pacote</h2>
     <p>Preços privados, não publicados. Contacta pelo WhatsApp com o pacote que escolheres.</p>
+    <div class="destaque amarelo" style="margin-bottom:16px">
+      <h3 style="margin-top:0">📊 Estado do contador</h3>
+      <p id="contador" style="margin:0;font-size:15px">A carregar…</p>
+    </div>
     <table style="width:100%;border-collapse:collapse;margin-bottom:16px">
       <thead>
         <tr>
@@ -159,5 +163,24 @@
     Academia Vegadlyra · Ferramenta local, privada e sem custos de subscrição · <a href="https://vegadlyra.github.io/" style="color:var(--verde);text-decoration:none">Página inicial</a>
   </footer>
 </div>
+
+<script>
+  fetch('contador.json')
+    .then(r => r.json())
+    .then(d => {
+      const el = document.getElementById('contador');
+      const faltam = Math.max(0, d.limite - d.vendidas);
+      if (d.vendidas >= d.limite) {
+        el.textContent = 'A Academia já está gratuita para todas as próximas entregas.';
+        el.style.color = 'var(--verde-escuro)';
+      } else {
+        el.textContent = 'Vendas pagas: ' + d.vendidas + ' de ' + d.limite + ' — faltam ' + faltam + ' para a Academia passar a ser gratuita.';
+        el.style.color = '#e65100';
+      }
+    })
+    .catch(() => {
+      document.getElementById('contador').textContent = 'Contador indisponível no momento.';
+    });
+</script>
 </body>
 </html>

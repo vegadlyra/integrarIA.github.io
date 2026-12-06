@@ -1,0 +1,5 @@
+{
+  "vendidas": 0,
+  "limite": 10,
+  "nota": "Contador de vendas pagas. Quando atingir o limite, a Academia passa a ser entregue gratuitamente."
+}
