@@ -452,7 +452,7 @@
   </section>
 
   <!-- Agentes Disponíveis -->
-  <section id="agentes" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
+    <section id="agentes" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
         <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Agentes Disponíveis</span>
@@ -466,7 +466,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
         <!-- Agente Local -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[420px]">
           <div class="space-y-6">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-xl bg-sky-50/50 text-sky-600 flex items-center justify-center"><i data-lucide="cpu" class="w-5 h-5"></i></div>
@@ -479,7 +479,7 @@
               <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></i> Funciona offline</span></div>
             </div>
           </div>
-          <div class="pt-6">
+          <div class="pt-6 mt-auto">
             <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
               <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
@@ -487,7 +487,7 @@
         </div>
 
         <!-- Deep Research -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[420px]">
           <div class="space-y-6">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-xl bg-amber-50/20 text-amber-600 flex items-center justify-center"><i data-lucide="search" class="w-5 h-5"></i></div>
@@ -496,10 +496,11 @@
             <p class="text-xs text-slate-500 leading-relaxed">Pesquisa qualquer tema na web, cruza fontes e gera um relatório completo (.md e .pdf) com citações. Ideal para estudos de mercado e relatórios.</p>
             <div class="bg-amber-50 p-4 rounded-xl border border-amber-100 space-y-2 text-xs text-amber-700">
               <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-500"></i> Requer internet</span></div>
-              <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-500"></i> Modelo qwen3.5:4b</span></li>
+              <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-500"></i> Modelo qwen3.5:4b</span></div>
+              <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-500"></i> Relatório em PDF</span></div>
             </div>
           </div>
-          <div class="pt-6">
+          <div class="pt-6 mt-auto">
             <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
               <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
@@ -507,7 +508,7 @@
         </div>
 
         <!-- Outros agentes -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[420px]">
           <div class="space-y-6">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-xl bg-violet-50/20 text-violet-600 flex items-center justify-center"><i data-lucide="zap" class="w-5 h-5"></i></div>
@@ -517,9 +518,10 @@
             <div class="bg-violet-50 p-4 rounded-xl border border-violet-100 space-y-2 text-xs text-violet-700">
               <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-violet-500"></i> À medida do teu negócio</span></div>
               <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-violet-500"></i> Consulta prévia grátis</span></div>
+              <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-violet-500"></i> Desenvolvimento rápido</span></div>
             </div>
           </div>
-          <div class="pt-6">
+          <div class="pt-6 mt-auto">
             <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
               <span>Pedir Orçamento</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
@@ -533,7 +535,7 @@
   <section id="contacto" class="py-20 md:py-28 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl mx-auto text-center">
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Tem Questões?</h2>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">Tem Questões?</h2>
         <p class="text-base text-slate-600 mt-4">
           Não sabes por onde começar? Envia uma mensagem pelo WhatsApp e explico tudo sem compromisso.
         </p>
@@ -552,16 +554,18 @@
     </div>
   </section>
 
-  <script>
-    // Smooth scroll for internal links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-          behavior: 'smooth'
-        });
+</div>
+
+<script>
+  // Smooth scroll for internal links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior: 'smooth'
       });
     });
-  </script>
+  });
+</script>
 </body>
 </html>
