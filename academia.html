@@ -207,28 +207,25 @@
     <p style="font-size:13px;color:#777">Preços privados, não publicados. A instalação é feita no teu computador. Requer ligação à internet.</p>
   </section>
 
+
+  <section>
+    <h2>Exportar conversas do Ollama</h2>
+    <p>Já tens conversas guardadas no Ollama Desktop? Podes exportá-las para um ficheiro único que a Academia pode ler como memória de contexto.</p>
+    <ol>
+      <li>No teu PC, executa o <b>launcher de exportação</b> (<code>1-Lançar-Academia.bat</code> na pasta <code>Academia-Entrega-Privada\Memoria\</code>).</li>
+      <li>O script lê a base de dados do Ollama (apenas leitura) e grava o ficheiro <code>historico_qwen4b_ollama.md</code> na pasta <code>Memoria\</code>.</li>
+      <li>Na Academia, escolhe esse ficheiro como memória de trabalho e o modelo terá acesso às conversas anteriores.</li>
+    </ol>
+    <div class="destaque amarelo">
+      <h3 style="margin-top:0">⚙️ Como funciona o exportador</h3>
+      <p>O script é executado localmente no teu PC. Lê a base de dados SQLite do Ollama Desktop (<code>db.sqlite</code>), filtra apenas conversas do modelo <code>qwen3.5:4b</code> e grava tudo num único ficheiro Markdown organizado por data e título de conversa.</p>
+      <p>Ficheiro gerado: <code>historico_qwen4b_ollama.md</code> (7 conversas, 17 mensagens do qwen3.5:4b já exportadas).</p>
+    </div>
+  </section>
+
   <footer>
     Academia Vegadlyra · Ferramenta local, privada e sem custos de subscrição · <a href="https://vegadlyra.github.io/" style="color:var(--verde);text-decoration:none">Página inicial</a>
   </footer>
 </div>
-
-<script>
-  fetch('contador.json')
-    .then(r => r.json())
-    .then(d => {
-      const el = document.getElementById('contador');
-      const faltam = Math.max(0, d.limite - d.vendidas);
-      if (d.vendidas >= d.limite) {
-        el.textContent = 'A Academia já está gratuita para todas as próximas entregas.';
-        el.style.color = 'var(--verde-escuro)';
-      } else {
-        el.textContent = 'Vendas pagas: ' + d.vendidas + ' de ' + d.limite + ' — faltam ' + faltam + ' para a Academia passar a ser gratuita.';
-        el.style.color = '#e65100';
-      }
-    })
-    .catch(() => {
-      document.getElementById('contador').textContent = 'Contador indisponível no momento.';
-    });
-</script>
 </body>
 </html>
